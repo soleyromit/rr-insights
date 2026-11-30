@@ -153,6 +153,38 @@ export const WHITEBOARD_ARTIFACTS: WhiteboardArtifact[] = [
 
 export const VERSION_HISTORY: VersionEntry[] = [
   {
+    version: 'v19.24',
+    date: '2026-11-30',
+    summary: 'Headless vault-only sync (Nov 30), Nov 23-27 window; Granola MCP unavailable. Anchor was Nov 22. Sessions synced: Skills tracking review with Aarti, Yash and Sankalp (Nov 23), MD placement scheduling and TAM analysis (Nov 23), MSPE requirements and placement workflows (Nov 24), ED discussion on MSPE prototype (Nov 24), ACHE DO and Belmont call (Nov 24, corroboration only), Emerging domain discussion (Nov 25). 8 insights added. Prism TAM working group Nov 27 skipped: recording captured no meeting audio. Personal and family details excluded.',
+    insightCount: 534,
+    sessionsAdded: 6,
+    changedFiles: ['src/data/insights.ts', 'src/data/version.ts', 'src/data/personas.ts'],
+  },
+  {
+    version: 'v19.23',
+    date: '2026-11-23',
+    summary: 'Headless vault-only sync (Nov 23), Nov 14-22 window; Granola MCP unavailable. Anchor was Nov 13. Sessions synced: Skills flow working session 1 + evaluation-methods variant G decision (Nov 16), AM outreach / UFL MD placement (Nov 16), MD placement process with Ashish (Nov 17), TAM source-variance review (Nov 17), MD/DO/pharmacy outreach and gap analysis (Nov 18), Prism TAM working group (Nov 19, Nov 20), TAM revenue modeling and pricing (Nov 20), client pitching strategy review (Nov 22). 12 insights, 1 conflict opened (conf-prism-grad-student-fee), conf-tam-program-count extended. No Arun 1:1 in window.',
+    insightCount: 526,
+    sessionsAdded: 10,
+    changedFiles: ['src/data/insights.ts', 'src/data/conflicts.ts', 'src/data/version.ts', 'src/data/personas.ts'],
+  },
+  {
+    version: 'v19.22',
+    date: '2026-11-16',
+    summary: 'Headless vault-only sync (Nov 16), Nov 7-13 window; Granola MCP unavailable. Anchor was Nov 6. Sessions synced: Prism TAM working group (Nov 9, 11, 13), MD/DO demo and outreach strategy (Nov 10 x2), deliverables review (MedBiquitous, ClinEd/RFP gaps), emerging-domains program reviews (Nov 9 x2, Nov 10), preceptor evaluation form call (Nov 13). 7 insights, 1 conflict opened (conf-tam-program-count). No Arun 1:1 in window.',
+    insightCount: 514,
+    sessionsAdded: 11,
+    changedFiles: ['src/data/insights.ts', 'src/data/conflicts.ts', 'src/data/version.ts', 'src/data/personas.ts'],
+  },
+  {
+    version: 'v19.21',
+    date: '2026-11-09',
+    summary: 'Headless vault-only sync (Nov 9), Oct 6-Nov 6 window; Granola MCP unavailable, Obsidian vault the sole source, notes selected by filename date and deduped by granola id. Anchor was Oct 5 (ins-ce-oct05-01). Sessions synced: Skills Checklist / Prism Skills Tracking thread (Oct 8, Oct 9 x2, Oct 15, Oct 19 competitive analysis, Oct 26, Oct 28, Oct 29, Nov 2, Nov 4 x2, Nov 6), Qualtrics survey demo (Oct 26), MyClinicalExchange and ACEMAPP competitor demos (Oct 26, Oct 30), pharmacy student research interview (Nov 2), Prism product vision (Nov 4), Belmont COM discovery (Nov 6) and medical education student journey interview (Nov 6). 19 new insights; opened conf-skills-competency-entity, conf-skills-bulk-import, conf-skills-multi-list and conf-em-launch-window. Excluded: market-expansion KPI, TAM, outreach, RFP and conference-targeting meetings, revenue-target workshop, newsletter, the Oct 8 design-review note (contains personal and HR content), scheduling-only notes. No Arun 1:1 in window; Performance Ledger untouched.',
+    insightCount: 507,
+    sessionsAdded: 19,
+    changedFiles: ['src/data/insights.ts', 'src/data/conflicts.ts', 'src/data/version.ts', 'src/data/personas.ts'],
+  },
+  {
     version: 'v19.20',
     date: '2026-10-26',
     summary: 'Headless vault-only sync (Oct 26); window Sep 18-Oct 5, anchor Sep 18. Sessions synced: learning contract configuration review (Sep 18), Ayaz/Pinaz AM review (Sep 23), skills checklist with Sankalp (Sep 23), Trevor Utley DO domain review (Sep 24), Prism essentials Day 2 and placement workflows (Sep 25), strategy cascade (Sep 28), post-Cohere Days 3-5 (Sep 30, Oct 1, Oct 2), pharmacy competitive analysis (Sep 20 + Oct 1), pharmacy accreditation session with Dr. Gilzai (Oct 5). 13 new insights; opened conf-pharmacy-program-count. Personal and consulting-side content excluded.',
