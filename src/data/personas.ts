@@ -153,6 +153,14 @@ export const WHITEBOARD_ARTIFACTS: WhiteboardArtifact[] = [
 
 export const VERSION_HISTORY: VersionEntry[] = [
   {
+    version: 'v19.25',
+    date: '2026-12-07',
+    summary: 'Headless vault-only sync (Dec 7), Dec 1-4 window; Granola MCP unavailable, vault notes and their vault transcripts used. Anchor was Nov 25. Sessions synced: MSPOT curriculum mapping webinar (Dec 1), DO/MD gap review with account management (Dec 2), MSPE data extraction and Power BI feed (Dec 2), MD client account call (Dec 3), Skills checklist design review (Dec 3), weekly learning session for account managers and CS (Dec 4). 12 insights added; opened conf-skills-jan1-milestone and extended conf-skills-multi-list. No late-arriving Nov 20-30 notes needed syncing. Excluded: client pricing and budget, outreach CRM process, personal chat. No Arun 1:1 in window; Performance Ledger untouched.',
+    insightCount: 546,
+    sessionsAdded: 6,
+    changedFiles: ['src/data/insights.ts', 'src/data/conflicts.ts', 'src/data/version.ts', 'src/data/personas.ts'],
+  },
+  {
     version: 'v19.24',
     date: '2026-11-30',
     summary: 'Headless vault-only sync (Nov 30), Nov 23-27 window; Granola MCP unavailable. Anchor was Nov 22. Sessions synced: Skills tracking review with Aarti, Yash and Sankalp (Nov 23), MD placement scheduling and TAM analysis (Nov 23), MSPE requirements and placement workflows (Nov 24), ED discussion on MSPE prototype (Nov 24), ACHE DO and Belmont call (Nov 24, corroboration only), Emerging domain discussion (Nov 25). 8 insights added. Prism TAM working group Nov 27 skipped: recording captured no meeting audio. Personal and family details excluded.',
